@@ -232,21 +232,6 @@ The suite checks the typed-partial-function contract, validity-pushdown refusal,
 the VLR homomorphism laws (Proposition 1), incremental-vs-full agreement
 (Theorem 4), and the planted flip / null control.
 
-## Citation
-
-If you use this code, please cite the paper. **Fill in the author and venue
-details for your submission:**
-
-```bibtex
-@inproceedings{leaderlens,
-  title     = {Leaderboards Are Materialized Views: Validity-Aware,
-               Provenance-Tracked Ranking Audit for Forecasting Benchmarks},
-  author    = {TODO: Author Names},
-  booktitle = {TODO: Venue},
-  year      = {TODO}
-}
-```
-
 ## License
 
 Released under the MIT License — see [LICENSE](LICENSE).
