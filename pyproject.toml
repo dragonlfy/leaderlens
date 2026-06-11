@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leaderlens"
+version = "0.1.0"
+description = "Validity-aware, provenance-tracked ranking audit for forecasting leaderboards (reference implementation)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+keywords = [
+    "leaderboards",
+    "benchmarking",
+    "forecasting",
+    "time-series",
+    "ranking",
+    "provenance",
+    "materialized-views",
+]
+authors = [{ name = "TODO: Author Names" }]
+dependencies = ["numpy>=1.22"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/TODO/leaderlens"
+Source = "https://github.com/TODO/leaderlens"
+
+[tool.setuptools.packages.find]
+include = ["leaderlens*"]
+exclude = ["tests*", "examples*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
