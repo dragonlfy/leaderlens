@@ -1,8 +1,6 @@
-# LeaderLens
+# Leaderboards Are Materialized Views: Validity-Aware, Provenance-Tracked Auditing of Forecasting Benchmarks
 
-**Leaderboards are materialized views.** This is a reference implementation of
-*"Leaderboards Are Materialized Views: Validity-Aware, Provenance-Tracked
-Ranking Audit for Forecasting Benchmarks."* It treats a forecasting
+**Leaderboards are materialized views.** It treats a forecasting
 leaderboard not as a table of numbers but as a **view** `L = π γ σ(S)` over a
 prediction store `S` — and then does what databases have always done to views:
 track validity, track provenance, and maintain them incrementally.
